@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Enquiry | Sunbeam Institute</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body data-page="admission">
+
+    <div id="site-header"></div>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="breadcrumbs">
+                    <a href="index.html">Home</a> / Admission
+                </div>
+
+                <span class="eyebrow">Take the first step</span>
+
+                <h1>Start your admission journey</h1>
+
+                <p>
+                    Tell us a little about yourself and the program you are interested in.
+                    The institute team can help with eligibility, fees and batch details.
+                </p>
+            </div>
+        </section>
+
+        <section class="section section-soft">
+            <div class="container grid-2">
+
+                <div>
+                    <span class="eyebrow">Admission enquiry</span>
+
+                    <h2>Your next opportunity begins with a conversation.</h2>
+
+                    <p>
+                        Complete the enquiry form and share your preferred course.
+                        Keep your contact details accurate so the team can get back to you.
+                    </p>
+
+                    <ul class="check-list">
+                        <li>Explore available programs and course details</li>
+                        <li>Ask about eligibility and required documents</li>
+                        <li>Confirm fees, batch schedules and learning mode</li>
+                        <li>Understand the next steps in the admission process</li>
+                    </ul>
+
+                    <div class="notice">
+                        This is an academic demonstration website. The form saves your enquiry
+                        in this browser only; it does not submit to Sunbeam's official admission system.
+                    </div>
+                </div>
+
+                <form class="form-card" data-local-form="admission">
+                    <h3>Admission Enquiry Form</h3>
+
+                    <p>Fields marked * are required.</p>
+
+                    <div class="form-grid">
+
+                        <div class="field">
+                            <label for="name">Full Name *</label>
+                            <input
+                                id="name"
+                                name="name"
+                                required
+                                placeholder="Enter your full name"
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Email Address *</label>
+                            <input
+                                id="email"
+                                name="email"
+                                type="email"
+                                required
+                                placeholder="name@example.com"
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="phone">Mobile Number *</label>
+                            <input
+                                id="phone"
+                                name="phone"
+                                type="tel"
+                                pattern="[0-9+() -]{10,15}"
+                                required
+                                placeholder="+91 98765 43210"
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="city">City *</label>
+                            <input
+                                id="city"
+                                name="city"
+                                required
+                                placeholder="Your city"
+                            >
+                        </div>
+
+                        <div class="field full">
+                            <label for="course">Course Interested In *</label>
+                            <select id="course" name="course" required>
+                                <option value="">Select a course</option>
+                                <option>Core Java</option>
+                                <option>Python Development</option>
+                                <option>C++ Programming</option>
+                                <option>Data Structures and Algorithms</option>
+                                <option>PreCAT (Section A + B)</option>
+                                <option>CDAC Post Graduate Programs</option>
+                                <option>Other / Need Guidance</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="education">Highest Qualification *</label>
+                            <select id="education" name="education" required>
+                                <option value="">Select qualification</option>
+                                <option>12th / Diploma</option>
+                                <option>Graduate</option>
+                                <option>Post Graduate</option>
+                                <option>Currently Studying</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="mode">Preferred Learning Mode</label>
+                            <select id="mode" name="mode">
+                                <option>Not decided</option>
+                                <option>Classroom</option>
+                                <option>Online</option>
+                                <option>Hybrid</option>
+                            </select>
+                        </div>
+
+                        <div class="field full">
+                            <label for="message">Your Question (Optional)</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                placeholder="Tell us what you would like to know..."
+                            ></textarea>
+                        </div>
+
+                        <div class="field full">
+                            <button class="btn btn-primary" type="submit">
+                                Submit Enquiry ↗
+                            </button>
+
+                            <span class="form-help">
+                                Your information is stored locally in this browser for demonstration.
+                            </span>
+                        </div>
+
+                    </div>
+                </form>
+
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+
+</body>
+</html>

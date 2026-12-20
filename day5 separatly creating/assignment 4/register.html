@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | Sunbeam Institute</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body data-page="register">
+
+    <div id="site-header"></div>
+
+    <main class="auth-wrap">
+        <div class="container">
+            <div class="auth-layout">
+
+                <aside class="auth-side">
+                    <div>
+                        <a class="brand" href="index.html">
+                            <span class="brand-mark">S</span>
+                            <span>
+                                Sunbeam Institute
+                                <small>of Information Technology</small>
+                            </span>
+                        </a>
+
+                        <div style="margin-top:65px">
+                            <span class="eyebrow" style="color:#8be4e2">
+                                Join our community
+                            </span>
+
+                            <h2>Start something great.</h2>
+
+                            <p>
+                                Create your account to begin exploring learning
+                                opportunities and course information.
+                            </p>
+                        </div>
+                    </div>
+
+                    <p style="font-size:.82rem;margin:35px 0 0">
+                        Your next chapter starts with one step.
+                    </p>
+                </aside>
+
+                <section class="auth-form">
+                    <span class="eyebrow">Create your profile</span>
+
+                    <h2>Register</h2>
+
+                    <p>Fill in your details to create an account.</p>
+
+                    <form data-local-form="register">
+
+                        <div class="field">
+                            <label for="name">Full Name</label>
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                placeholder="Enter your full name"
+                                required
+                                autocomplete="name"
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Email Address</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                required
+                                autocomplete="email"
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="phone">Phone Number</label>
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                pattern="[0-9+() -]{10,15}"
+                                placeholder="Enter your phone number"
+                                required
+                                autocomplete="tel"
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="password">Password</label>
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                minlength="6"
+                                placeholder="Create a password (min. 6 characters)"
+                                required
+                                autocomplete="new-password"
+                            >
+                        </div>
+
+                        <div class="field">
+                            <label for="confirmPassword">Confirm Password</label>
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                name="confirmPassword"
+                                minlength="6"
+                                placeholder="Confirm your password"
+                                required
+                                autocomplete="new-password"
+                            >
+                        </div>
+
+                        <button class="btn btn-primary" type="submit">
+                            Create Account →
+                        </button>
+
+                    </form>
+
+                    <p class="auth-bottom">
+                        Already have an account?
+                        <a href="login.html">Login</a>
+                    </p>
+
+                    <div class="notice">
+                        Demo registration stores account details in your browser only.
+                        Do not use a real password.
+                    </div>
+
+                    <p class="form-help">
+                        <a href="index.html">← Back to Home</a>
+                    </p>
+                </section>
+
+            </div>
+        </div>
+    </main>
+
+    <div id="site-footer"></div>
+
+</body>
+</html>
