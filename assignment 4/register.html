@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sunbeam Institute of Information Technology - professional IT education and training.">
+  <title>Registration | Sunbeam Institute</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">S</span>
+      <span><span class="brand-name">Sunbeam Institute</span><br><span class="brand-tagline">Empowering Careers Through Technology</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="courses.html">Courses</a>
+      <a href="admission.html">Admission</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </nav>
+  </div>
+</header>
+
+
+<main class="auth-page">
+  <section class="auth-card">
+    <h1>Create Account</h1><p class="form-intro">Register to get started</p>
+    <form id="registerForm" data-demo-form>
+      <div class="form-group"><label for="regName">Full Name</label><input id="regName" name="name" type="text" placeholder="Enter your name" required></div>
+      <div class="form-group"><label for="regEmail">Email Address</label><input id="regEmail" name="email" type="email" placeholder="Enter your email" required></div>
+      <div class="form-group"><label for="regPhone">Phone Number</label><input id="regPhone" name="phone" type="tel" pattern="[0-9+ -]{10,15}" placeholder="Enter your phone number" required></div>
+      <div class="form-group"><label for="password">Password</label><input id="password" name="password" type="password" minlength="6" placeholder="Create a password" required></div>
+      <div class="form-group"><label for="confirmPassword">Confirm Password</label><input id="confirmPassword" name="confirmPassword" type="password" minlength="6" placeholder="Confirm your password" required></div>
+      <button class="btn btn-primary" style="width:100%" type="submit">Register</button>
+      <div class="notice" role="status"></div>
+    </form>
+    <p class="auth-bottom">Already have an account? <a href="login.html">Login</a></p>
+    <p class="small-note">Demo form only. Registration data is not stored or sent to a server.</p>
+  </section>
+</main>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><h3>Sunbeam Institute</h3><p>Professional IT education, practical learning and career-focused training to help students prepare for opportunities in the technology industry.</p></div>
+      <div><h3>Quick Links</h3><div class="footer-links">
+        <a href="index.html">Home</a><a href="about.html">About Us</a><a href="courses.html">Courses</a><a href="admission.html">Admission</a><a href="contact.html">Contact Us</a>
+      </div></div>
+      <div><h3>Contact Information</h3><p>Hinjawadi, Pune, Maharashtra</p><p><a href="tel:+918282829806">+91 82828 29806</a></p><p><a href="mailto:siit@sunbeaminfo.com">siit@sunbeaminfo.com</a></p></div>
+    </div>
+    <div class="copyright">© 2026 Sunbeam Institute. All Rights Reserved. | Student Website Assignment</div>
+  </div>
+</footer>
+
+</body>
+</html>
